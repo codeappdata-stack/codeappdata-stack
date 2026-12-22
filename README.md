@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/codeappdata-stack/estimate-book-downloads/releases/latest">
-    <img src="https://img.shields.io/badge/EstiPro-v1.29.0-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="EstiPro v1.29.0" />
+    <img src="https://img.shields.io/badge/EstiPro-v1.29.1-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="EstiPro v1.29.1" />
   </a>
   <img src="https://img.shields.io/badge/Offline--First-100%25-047857?style=for-the-badge" alt="100% Offline-First" />
   <img src="https://img.shields.io/badge/Encryption-AES--256--GCM-0f172a?style=for-the-badge&logo=shield&logoColor=6ee7b7" alt="AES-256-GCM" />
