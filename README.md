@@ -27,6 +27,12 @@
   </a>
 </p>
 
+#### Windows Desktop Startup Preview
+
+<p align="center">
+  <img src="./assets/desktop-splash-demo.gif" alt="EstiPro Windows Desktop Startup Screen Preview" width="80%" />
+</p>
+
 ---
 
 ### Optional Paid Add-On — **Tally Merge** *(Windows Desktop + TallyPrime)*
